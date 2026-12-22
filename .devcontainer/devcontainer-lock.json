@@ -1,9 +1,19 @@
 {
   "features": {
+    "ghcr.io/devcontainers-extra/features/apt-get-packages:1": {
+      "version": "1.0.8",
+      "resolved": "ghcr.io/devcontainers-extra/features/apt-get-packages@sha256:776fa11c30c50fa91d5e1bf050444b0f130827457109c349db92e8e126b750ec",
+      "integrity": "sha256:776fa11c30c50fa91d5e1bf050444b0f130827457109c349db92e8e126b750ec"
+    },
     "ghcr.io/devcontainers/features/git-lfs:1": {
       "version": "1.2.6",
       "resolved": "ghcr.io/devcontainers/features/git-lfs@sha256:eb47c8dbb028872131e2edc2010d423219862b2362f339fc48682d0fcb2ad728",
       "integrity": "sha256:eb47c8dbb028872131e2edc2010d423219862b2362f339fc48682d0fcb2ad728"
+    },
+    "ghcr.io/devcontainers/features/rust:1": {
+      "version": "1.6.1",
+      "resolved": "ghcr.io/devcontainers/features/rust@sha256:c0ec86ca53160fc71bbf9810d9c87848bf57d235c926e02f56d86da9601928d2",
+      "integrity": "sha256:c0ec86ca53160fc71bbf9810d9c87848bf57d235c926e02f56d86da9601928d2"
     },
     "ghcr.io/helpers4/devcontainer/auto-header:1": {
       "version": "1.2.4",
@@ -14,9 +24,9 @@
       ]
     },
     "ghcr.io/helpers4/devcontainer/claude-dev:1": {
-      "version": "1.4.3",
-      "resolved": "ghcr.io/helpers4/devcontainer/claude-dev@sha256:c75b3501171e53dee9b526c0957dc2cc1c62395f6a9340ebc76881fc30c8afda",
-      "integrity": "sha256:c75b3501171e53dee9b526c0957dc2cc1c62395f6a9340ebc76881fc30c8afda",
+      "version": "1.4.4",
+      "resolved": "ghcr.io/helpers4/devcontainer/claude-dev@sha256:fe696eafdfc30769a5d674d0050391b113948c2799a5e0c70db3b423d7068b7b",
+      "integrity": "sha256:fe696eafdfc30769a5d674d0050391b113948c2799a5e0c70db3b423d7068b7b",
       "dependsOn": [
         "ghcr.io/helpers4/devcontainer/helpers4-common:1"
       ]
@@ -38,14 +48,14 @@
       ]
     },
     "ghcr.io/helpers4/devcontainer/github-dev:1": {
-      "version": "1.0.7",
-      "resolved": "ghcr.io/helpers4/devcontainer/github-dev@sha256:b036ea02856d332a234ed720d35d395f0d5f9ca92bdf0940f5e1111a7f936480",
-      "integrity": "sha256:b036ea02856d332a234ed720d35d395f0d5f9ca92bdf0940f5e1111a7f936480"
+      "version": "1.0.8",
+      "resolved": "ghcr.io/helpers4/devcontainer/github-dev@sha256:5b2b3590d3a10528b4fdd914f7a2ceb780f9d91641cd4eef1c1811dee77c4f3e",
+      "integrity": "sha256:5b2b3590d3a10528b4fdd914f7a2ceb780f9d91641cd4eef1c1811dee77c4f3e"
     },
     "ghcr.io/helpers4/devcontainer/helpers4-common:1": {
-      "version": "1.2.4",
-      "resolved": "ghcr.io/helpers4/devcontainer/helpers4-common@sha256:0aec7c2d5d322a23c2b7a84fcfbfdb0be2fabae23238ca314579f7dc580dd066",
-      "integrity": "sha256:0aec7c2d5d322a23c2b7a84fcfbfdb0be2fabae23238ca314579f7dc580dd066"
+      "version": "1.2.5",
+      "resolved": "ghcr.io/helpers4/devcontainer/helpers4-common@sha256:2f2d69a331e533017ef9180d67713dc0a288882076bfa4e47016003cb4e643ba",
+      "integrity": "sha256:2f2d69a331e533017ef9180d67713dc0a288882076bfa4e47016003cb4e643ba"
     },
     "ghcr.io/helpers4/devcontainer/openbao-env:1": {
       "version": "1.0.1",
